@@ -12,4 +12,4 @@ pyinstaller catframes.py
 
 Затем, если перенести куда-то полученную папку dist, почистить директорию, снова выполнить ту же команду для `catmanager.py` и сравнить их, окажется, что содержимое `_internal` - это набор немодифицированных модулей, который может быть слит воедино для нескольких исполняемых файлов:
 
-![pyinstaller_experiment](https://github.com/user-attachments/assets/9127def5-1926-469d-9e6e-a03032e165f3)
+![pyinstaller_experiment_2](https://github.com/user-attachments/assets/ece00038-c41a-41b7-a8b1-71330cc9bb0e)
