@@ -13,3 +13,7 @@ pyinstaller catframes.py
 Затем, если перенести куда-то полученную папку dist, почистить директорию, снова выполнить ту же команду для `catmanager.py` и сравнить их, окажется, что содержимое `_internal` - это набор немодифицированных модулей, который может быть слит воедино для нескольких исполняемых файлов:
 
 ![pyinstaller_experiment_2](https://github.com/user-attachments/assets/ece00038-c41a-41b7-a8b1-71330cc9bb0e)
+
+Для тестирования, [на официальном сайте FFmpeg](https://ffmpeg.org/download.html) я нашел сборки только для 64-битных систем.
+
+Для x86 использую это: https://archive.org/details/FFmpegWindows2020082432-bitZeranoe
