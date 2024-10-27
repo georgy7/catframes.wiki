@@ -17,6 +17,7 @@ pyinstaller catframes.py
 Для тестирования, [на официальном сайте FFmpeg](https://ffmpeg.org/download.html) я нашел сборки только для 64-битных систем.
 
 Для x86 использую это: https://archive.org/details/FFmpegWindows2020082432-bitZeranoe
+| **[Зеркало](https://itustinov.ru/mirror/ffmpeg-20200824-3477feb-win32-static.zip)**
 
 ```
 ffmpeg-20200824-3477feb-win32-static.zip
