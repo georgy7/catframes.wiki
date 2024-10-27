@@ -14,6 +14,14 @@ pyinstaller catframes.py
 
 ![pyinstaller_experiment_2](https://github.com/user-attachments/assets/ece00038-c41a-41b7-a8b1-71330cc9bb0e)
 
+Альтернативно, можно использовать [Nuitka](https://nuitka.net/). Принцип тот же — две папки сливаются воедино.
+
+```
+pip install nuitka
+nuitka --standalone catframes.py
+nuitka --standalone --windows-console-mode=disable catmanager.py
+```
+
 Для тестирования, [на официальном сайте FFmpeg](https://ffmpeg.org/download.html) я нашел сборки только для 64-битных систем.
 
 Для x86 использую это: https://archive.org/details/FFmpegWindows2020082432-bitZeranoe
