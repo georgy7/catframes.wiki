@@ -25,3 +25,6 @@ ffmpeg-20200824-3477feb-win32-static.zip
 CRC32: 589179de
 MD5: f116ec8f16a8b9dca294409036fe73e5
 SHA1: ab875d90406ae0fc0ee2dba2d4b53ee6df91f9d1
+SHA256: bc771b41b448ed1bc2f45d6bfc30e6ea40d2682b8f9c721e7b76c2c4c6c143ee
+```
+
