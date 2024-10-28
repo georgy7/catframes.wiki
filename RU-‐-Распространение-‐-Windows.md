@@ -8,8 +8,11 @@ nuitka --standalone catframes.py
 nuitka --standalone --windows-console-mode=disable --enable-plugin=tk-inter catmanager.py
 ```
 
-Затем, папки `catframes.dist` и `catmanager.dist` сливаются воедино.
+При первом запуске Nuitka предложит скачать компилятор и задаст еще какой-то вопрос. Если ответить оба раза `yes`, всё соберётся автоматически.
 
+Затем, папки `catframes.dist` и `catmanager.dist` нужно слить воедино.
+
+_____
 
 Для тестирования, [на официальном сайте FFmpeg](https://ffmpeg.org/download.html) я нашел сборки только для 64-битных систем.
 
