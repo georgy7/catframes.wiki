@@ -9,7 +9,7 @@ nuitka --standalone --windows-console-mode=disable --enable-plugin=tk-inter catm
 ```
 
 При первом запуске Nuitka предложит скачать компилятор и задаст еще какой-то вопрос. Если ответить оба раза `yes`, всё соберётся автоматически.
-Затем, папки `catframes.dist` и `catmanager.dist` нужно слить воедино.
+Затем папки `catframes.dist` и `catmanager.dist` нужно слить воедино.
 
 _____
 
