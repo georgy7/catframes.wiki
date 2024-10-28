@@ -19,7 +19,7 @@ pyinstaller catframes.py
 ```
 pip install nuitka
 nuitka --standalone catframes.py
-nuitka --standalone --windows-console-mode=disable catmanager.py
+nuitka --standalone --windows-console-mode=disable --enable-plugin=tk-inter catmanager.py
 ```
 
 Для тестирования, [на официальном сайте FFmpeg](https://ffmpeg.org/download.html) я нашел сборки только для 64-битных систем.
