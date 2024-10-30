@@ -3,6 +3,7 @@
 Необходимо использовать её на той системе, для которой формируется пакет (например, 32-битный Windows&nbsp;7).
 
 ```
+pip install Pillow
 pip install nuitka
 nuitka --standalone catframes.py
 nuitka --standalone --windows-console-mode=disable --enable-plugin=tk-inter catmanager.py
