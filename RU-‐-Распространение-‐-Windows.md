@@ -9,7 +9,7 @@ nuitka --standalone catframes.py
 nuitka --standalone --windows-console-mode=disable --enable-plugin=tk-inter catmanager.py
 ```
 
-При первом запуске Nuitka предложит скачать компилятор и задаст еще какой-то вопрос. Если ответить оба раза `yes`, всё соберётся автоматически.
+При первом запуске Nuitka предложит скачать компилятор и анализатор зависимостей. Если ответить оба раза `yes`, всё соберётся автоматически.
 Затем папки `catframes.dist` и `catmanager.dist` нужно слить воедино.
 
 _____
