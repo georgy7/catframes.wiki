@@ -35,6 +35,7 @@ _____
 Во всяком случае, пока. Эти два пакета взаимозаменяемы.
 
 ```
+pip install Pillow
 pip install pyinstaller
 pyinstaller catframes.py
 pyinstaller -w catmanager.py
