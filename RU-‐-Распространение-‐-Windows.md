@@ -39,3 +39,5 @@ pip install pyinstaller
 pyinstaller catframes.py
 pyinstaller -w catmanager.py
 ```
+
+Эти два пакета взаимозаменяемы.
