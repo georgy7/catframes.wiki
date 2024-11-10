@@ -41,3 +41,11 @@ pyinstaller catframes.py
 pyinstaller -w catmanager.py
 ```
 
+_____
+
+Чтобы создать установщик, должен быть установлен Inno Setup версии 6.1.0 или выше.
+
+Также в Inno Setup необходимо установить [китайский язык](https://github.com/kira-96/Inno-Setup-Chinese-Simplified-Translation) в папку `Languages`.
+
+После компиляции, берётся папка `installer` (или её содержимое, разве что без файла `test.pas`), и собранное приложение помещается в подпапку `build`.
+Затем нужно открыть и запустить сборку `catframes.iss`.
