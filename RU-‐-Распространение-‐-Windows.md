@@ -1,16 +1,6 @@
-Для создания переносимых приложений используем [Nuitka](https://nuitka.net/) (сборка в директорию).
+Для создания переносимых приложений временно используются Nuitka и PyInstaller.
 
-Необходимо использовать её на той системе, для которой формируется пакет (например, 32-битный Windows&nbsp;7).
-
-```
-pip install Pillow
-pip install nuitka
-nuitka --standalone catframes.py
-nuitka --standalone --windows-console-mode=disable --enable-plugin=tk-inter catmanager.py
-```
-
-При первом запуске Nuitka предложит скачать компилятор и анализатор зависимостей. Если ответить оба раза `yes`, всё соберётся автоматически.
-Затем папки `catframes.dist` и `catmanager.dist` нужно слить воедино.
+Рассматривается такой вариант дальнейшего развития как портирование на C++.
 
 _____
 
@@ -27,18 +17,6 @@ CRC32: 589179de
 MD5: f116ec8f16a8b9dca294409036fe73e5
 SHA1: ab875d90406ae0fc0ee2dba2d4b53ee6df91f9d1
 SHA256: bc771b41b448ed1bc2f45d6bfc30e6ea40d2682b8f9c721e7b76c2c4c6c143ee
-```
-
-_____
-
-А на 64-битных системах наоборот [PyInstaller](https://pyinstaller.org/) делает сборки, на которые меньше агрятся антивирусы.
-Во всяком случае, пока. Эти два пакета взаимозаменяемы.
-
-```
-pip install Pillow
-pip install pyinstaller
-pyinstaller catframes.py
-pyinstaller -w catmanager.py
 ```
 
 _____
